@@ -1,32 +1,30 @@
 # Python-Automation
 
-Python automation scripts for everyday system and DevOps tasks.
+Python practice and automation scripts - core Python concepts and small automation examples.
 
-## Scripts
+## What's inside
 
-- `check_disk.py` — check disk usage
-- `check_service.py` — check whether a service is running
-- `cpu_check.py` — report CPU usage
-- `memory_check.py` — report memory usage
-- `backup.py` — back up files/folders
-- `log_cleanup.py` — clean up old log files
-- `file_organizer.py` — organize files into folders
-- `create_user.py` — create a system user
-- `email_sender.py` — send an email from Python
-- `s3_upload.py` — upload a file to Amazon S3
-- `ec2_list.py` — list EC2 instances
-- `ping_test.py` — ping a host and report reachability
-- `website_check.py` — check whether a website is up
+- `boto3_aws_automation.py` - AWS automation with boto3
+- `check_module.py`, `os_module.py`, `sys_module.py` - os/sys module practice
+- `database_connectivity.py` - database connection example
+- `exception_handling.py` - try/except practice
+- `facail_expression.py` - facial expression detection practice
+- `file_operations.py` - reading/writing files
+- `functions.py`, `oops.py` - functions and OOP practice
+- `list_dict_operations.py`, `set_operations.py`, `tuple_operations.py`, `string_operations.py` - data structure operations
+- `request_module.py` - HTTP requests with the requests library
+- `variables.py` - variables and data types
 
 ## Usage
 
 ```bash
-python3 check_disk.py
+python3 <script_name>.py
 ```
 
-Replace with any script above. AWS scripts (`s3_upload.py`, `ec2_list.py`) need AWS credentials configured, e.g. via `aws configure` — never hard-code keys in the scripts.
+Some scripts need extra packages (for example `boto3` for the AWS script) and AWS credentials configured - never hard-code keys in scripts.
 
 ## Tech
 
 - Python 3
-- AWS (boto3) for the S3/EC2 scripts
+- boto3 (AWS)
+- requests
