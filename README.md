@@ -5,17 +5,14 @@ Python practice and automation scripts - core Python concepts and small automati
 ## What's inside
 
 - `boto3_aws_automation.py` - AWS automation with boto3
-- `ssh_paramiko_connect.py`, `sftp_upload_file.py` - SSH/SFTP with Paramiko
+- `ssh_paramiko_connect.py`, `sftp_upload_file.py`, `module_paramiko.py`, `sudo_remote_paramiko.py` - SSH/SFTP and remote commands with Paramiko
 - `facial_recognition_compare.py` - comparing faces with face_recognition
-- `check_module.py`, `csv_module.py`, `json_module.py`, `time_module.py`, `sys_module.py`, `shutil_module.py`, `platform_module.py`, `random_module.py`, `regular_Expression.py`, `remote_module_.py` - standard library module practice
-- `csv_writer.py`, `csv_reader.py` - CSV reading/writing
-- `database.py` - database practice
-- `exception.py`, `exception_handling.py` - try/except practice
-- `file_handling.py`, `file_handling1.py`, `file_handling2.py`, `sample_text.txt` - reading/writing files
-- `functions.py`, `python_functions.py`, `oop.py`, `qr_Code.py` - functions, OOP and QR code practice
-- `list_filter_example.py`, `list_practice.py`, `tuple_practice.py`, `string_practice.py`, `dictionary_practice.py` - data structure practice
-- `requests_module.py`, `requests_module1.py`, `socket_module.py`, `smtplib_module.py`, `email_module.py` - networking and email practice
-- `variables.py`, `basic.py`, `calculator.py`, `conditionals.py`, `control_flow.py`, `while_loop.py` - basics and control flow
+- `check_module.py`, `regular_Expression.py`, `remote_module_.py` - standard library module and regex practice
+- `database_working.py` - database practice
+- `exception_handling.py` - try/except practice
+- `sample_text.txt` - sample data used by the file-handling examples
+- `python_functions.py`, `qr_Code.py` - functions and QR code practice
+- `list_filter_example.py` - list filtering practice
 
 ## Usage
 
@@ -24,7 +21,7 @@ pip install -r requirements.txt
 python3 <script_name>.py
 ```
 
-Some scripts need AWS credentials configured. Never hard-code passwords or keys in scripts - use environment variables.
+Some scripts need AWS credentials configured. Never hard-code passwords or keys in scripts - use environment variables. Copy `.env.example` to `.env` and fill in your own values for scripts that read configuration from the environment.
 
 ## Tech
 
