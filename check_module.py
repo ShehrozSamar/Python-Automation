@@ -1,7 +1,7 @@
 import mysql.connector
 
 
-mydb = mysql.connector.connect(host="192.168.247.133",user="python.connection",password="shahroz123",database="shahroz")
+mydb = mysql.connector.connect(host="192.168.247.133",user="python.connection",password=__import__("os").environ.get("DB_PASSWORD"),database="shahroz")
 
 ###########sql connection create object
 

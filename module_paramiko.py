@@ -1,7 +1,8 @@
 import paramiko
 
 hostname = "54.197.42.70"
-username = "ec2-user"
+import os
+username = os.environ.get("SSH_USERNAME")  # set via environment variable, never commit
 key_filename = r"C:\Users\Shahroz\Downloads\chef.pem"  # Path to your .pem key file
 
 # Load the SSH key

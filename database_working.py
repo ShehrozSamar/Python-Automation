@@ -15,7 +15,7 @@ def create_connection():
     current = datetime.now()
     now = current.strftime("%Y-%m-%d %H:%M:%S")
 
-    db = mysql.connector.connect(host="192.168.13.130",user="root",password="shahroz",database="trainer_details")
+    db = mysql.connector.connect(host="192.168.13.130",user="root",password=__import__("os").environ.get("DB_PASSWORD"),database="trainer_details")
 
 
     #create mysql to object
